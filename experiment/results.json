@@ -1,0 +1,446 @@
+{
+ "clinics": 1000,
+ "slowest_solve_ms": 975,
+ "all": [
+  {
+   "method": "none",
+   "group1_over": 10.962,
+   "group2_over": 7.825,
+   "all_over": 18.787,
+   "group1_days": 76.112,
+   "places": 0
+  },
+  {
+   "method": "calls",
+   "group1_over": 4.644,
+   "group2_over": 5.336,
+   "all_over": 9.98,
+   "group1_days": 33.365,
+   "places": 42.009
+  },
+  {
+   "method": "group",
+   "group1_over": 3.929,
+   "group2_over": 6.254,
+   "all_over": 10.183,
+   "group1_days": 28.814,
+   "places": 40.552
+  },
+  {
+   "method": "careful",
+   "group1_over": 2.653,
+   "group2_over": 6.079,
+   "all_over": 8.732,
+   "group1_days": 24.41,
+   "places": 42.242
+  },
+  {
+   "method": "snowday",
+   "group1_over": 2.623,
+   "group2_over": 3.83,
+   "all_over": 6.453,
+   "group1_days": 24.688,
+   "places": 46.789
+  }
+ ],
+ "versus": {
+  "calls": {
+   "fewer_over": 815,
+   "same": 185,
+   "more_over": 0,
+   "fewer_group1": 715
+  },
+  "group": {
+   "fewer_over": 840,
+   "same": 160,
+   "more_over": 0,
+   "fewer_group1": 588
+  },
+  "careful": {
+   "fewer_over": 697,
+   "same": 303,
+   "more_over": 0,
+   "fewer_group1": 24
+  }
+ },
+ "by": {
+  "Tue": [
+   {
+    "method": "none",
+    "group1_over": 7.655,
+    "group2_over": 5.435,
+    "all_over": 13.09,
+    "group1_days": 53.815,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 2.25,
+    "group2_over": 3.07,
+    "all_over": 5.32,
+    "group1_days": 18.05,
+    "places": 35.705
+   },
+   {
+    "method": "group",
+    "group1_over": 1.9,
+    "group2_over": 3.515,
+    "all_over": 5.415,
+    "group1_days": 16.14,
+    "places": 34.265
+   },
+   {
+    "method": "careful",
+    "group1_over": 1.47,
+    "group2_over": 3.38,
+    "all_over": 4.85,
+    "group1_days": 13.555,
+    "places": 35.835
+   },
+   {
+    "method": "snowday",
+    "group1_over": 1.47,
+    "group2_over": 2.36,
+    "all_over": 3.83,
+    "group1_days": 12.67,
+    "places": 40.73
+   }
+  ],
+  "Thu": [
+   {
+    "method": "none",
+    "group1_over": 8.06,
+    "group2_over": 5.53,
+    "all_over": 13.59,
+    "group1_days": 55.21,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 2.9,
+    "group2_over": 3.335,
+    "all_over": 6.235,
+    "group1_days": 19.77,
+    "places": 36.365
+   },
+   {
+    "method": "group",
+    "group1_over": 2.485,
+    "group2_over": 3.855,
+    "all_over": 6.34,
+    "group1_days": 17.445,
+    "places": 34.8
+   },
+   {
+    "method": "careful",
+    "group1_over": 1.735,
+    "group2_over": 3.55,
+    "all_over": 5.285,
+    "group1_days": 13.51,
+    "places": 37.17
+   },
+   {
+    "method": "snowday",
+    "group1_over": 1.73,
+    "group2_over": 2.35,
+    "all_over": 4.08,
+    "group1_days": 13.23,
+    "places": 41.95
+   }
+  ],
+  "Fri": [
+   {
+    "method": "none",
+    "group1_over": 8.2,
+    "group2_over": 5.44,
+    "all_over": 13.64,
+    "group1_days": 55.325,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 2.995,
+    "group2_over": 3.37,
+    "all_over": 6.365,
+    "group1_days": 19.54,
+    "places": 36.565
+   },
+   {
+    "method": "group",
+    "group1_over": 2.58,
+    "group2_over": 3.92,
+    "all_over": 6.5,
+    "group1_days": 16.93,
+    "places": 35.25
+   },
+   {
+    "method": "careful",
+    "group1_over": 2.015,
+    "group2_over": 3.675,
+    "all_over": 5.69,
+    "group1_days": 13.985,
+    "places": 37.19
+   },
+   {
+    "method": "snowday",
+    "group1_over": 2.015,
+    "group2_over": 2.38,
+    "all_over": 4.395,
+    "group1_days": 13.615,
+    "places": 42.16
+   }
+  ],
+  "Mon-Tue": [
+   {
+    "method": "none",
+    "group1_over": 15.175,
+    "group2_over": 11.35,
+    "all_over": 26.525,
+    "group1_days": 106.99,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 6.645,
+    "group2_over": 8.155,
+    "all_over": 14.8,
+    "group1_days": 51.245,
+    "places": 51.89
+   },
+   {
+    "method": "group",
+    "group1_over": 5.515,
+    "group2_over": 9.65,
+    "all_over": 15.165,
+    "group1_days": 44.24,
+    "places": 50.26
+   },
+   {
+    "method": "careful",
+    "group1_over": 3.5,
+    "group2_over": 9.535,
+    "all_over": 13.035,
+    "group1_days": 38.01,
+    "places": 51.795
+   },
+   {
+    "method": "snowday",
+    "group1_over": 3.41,
+    "group2_over": 5.945,
+    "all_over": 9.355,
+    "group1_days": 38.38,
+    "places": 57.105
+   }
+  ],
+  "Thu-Fri": [
+   {
+    "method": "none",
+    "group1_over": 15.72,
+    "group2_over": 11.37,
+    "all_over": 27.09,
+    "group1_days": 109.22,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 8.43,
+    "group2_over": 8.75,
+    "all_over": 17.18,
+    "group1_days": 58.22,
+    "places": 49.52
+   },
+   {
+    "method": "group",
+    "group1_over": 7.165,
+    "group2_over": 10.33,
+    "all_over": 17.495,
+    "group1_days": 49.315,
+    "places": 48.185
+   },
+   {
+    "method": "careful",
+    "group1_over": 4.545,
+    "group2_over": 10.255,
+    "all_over": 14.8,
+    "group1_days": 42.99,
+    "places": 49.22
+   },
+   {
+    "method": "snowday",
+    "group1_over": 4.49,
+    "group2_over": 6.115,
+    "all_over": 10.605,
+    "group1_days": 45.545,
+    "places": 52
+   }
+  ],
+  "none_at_weekend": [
+   {
+    "method": "none",
+    "group1_over": 10.932,
+    "group2_over": 7.976,
+    "all_over": 18.908,
+    "group1_days": 75.348,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 6.132,
+    "group2_over": 7.444,
+    "all_over": 13.576,
+    "group1_days": 42.62,
+    "places": 25.616
+   },
+   {
+    "method": "group",
+    "group1_over": 5.988,
+    "group2_over": 7.596,
+    "all_over": 13.584,
+    "group1_days": 41.52,
+    "places": 25.668
+   },
+   {
+    "method": "careful",
+    "group1_over": 5.036,
+    "group2_over": 7.624,
+    "all_over": 12.66,
+    "group1_days": 38.212,
+    "places": 26.872
+   },
+   {
+    "method": "snowday",
+    "group1_over": 5.024,
+    "group2_over": 7.3,
+    "all_over": 12.324,
+    "group1_days": 37.824,
+    "places": 27.868
+   }
+  ],
+  "small": [
+   {
+    "method": "none",
+    "group1_over": 11.208,
+    "group2_over": 7.852,
+    "all_over": 19.06,
+    "group1_days": 77.056,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 5.424,
+    "group2_over": 5.456,
+    "all_over": 10.88,
+    "group1_days": 38.728,
+    "places": 37.872
+   },
+   {
+    "method": "group",
+    "group1_over": 4.18,
+    "group2_over": 6.864,
+    "all_over": 11.044,
+    "group1_days": 31.028,
+    "places": 36.78
+   },
+   {
+    "method": "careful",
+    "group1_over": 1.996,
+    "group2_over": 6.672,
+    "all_over": 8.668,
+    "group1_days": 24.76,
+    "places": 37.992
+   },
+   {
+    "method": "snowday",
+    "group1_over": 1.896,
+    "group2_over": 2.832,
+    "all_over": 4.728,
+    "group1_days": 27.484,
+    "places": 39.928
+   }
+  ],
+  "medium": [
+   {
+    "method": "none",
+    "group1_over": 10.936,
+    "group2_over": 7.704,
+    "all_over": 18.64,
+    "group1_days": 75.84,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 3.868,
+    "group2_over": 4.504,
+    "all_over": 8.372,
+    "group1_days": 28.364,
+    "places": 49.18
+   },
+   {
+    "method": "group",
+    "group1_over": 3.044,
+    "group2_over": 5.6,
+    "all_over": 8.644,
+    "group1_days": 23.004,
+    "places": 47.016
+   },
+   {
+    "method": "careful",
+    "group1_over": 1.86,
+    "group2_over": 5.332,
+    "all_over": 7.192,
+    "group1_days": 18.532,
+    "places": 49.14
+   },
+   {
+    "method": "snowday",
+    "group1_over": 1.856,
+    "group2_over": 2.54,
+    "all_over": 4.396,
+    "group1_days": 18.568,
+    "places": 55.748
+   }
+  ],
+  "large": [
+   {
+    "method": "none",
+    "group1_over": 10.772,
+    "group2_over": 7.768,
+    "all_over": 18.54,
+    "group1_days": 76.204,
+    "places": 0
+   },
+   {
+    "method": "calls",
+    "group1_over": 3.152,
+    "group2_over": 3.94,
+    "all_over": 7.092,
+    "group1_days": 23.748,
+    "places": 55.368
+   },
+   {
+    "method": "group",
+    "group1_over": 2.504,
+    "group2_over": 4.956,
+    "all_over": 7.46,
+    "group1_days": 19.704,
+    "places": 52.744
+   },
+   {
+    "method": "careful",
+    "group1_over": 1.72,
+    "group2_over": 4.688,
+    "all_over": 6.408,
+    "group1_days": 16.136,
+    "places": 54.964
+   },
+   {
+    "method": "snowday",
+    "group1_over": 1.716,
+    "group2_over": 2.648,
+    "all_over": 4.364,
+    "group1_days": 14.876,
+    "places": 63.612
+   }
+  ]
+ }
+}

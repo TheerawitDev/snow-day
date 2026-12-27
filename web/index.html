@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snow Day: who gets the catch-up appointments after a storm?</title>
+<meta name="description" content="A planning aid for radiotherapy teams. After a storm closure it shares out the few catch-up appointments so that fewer cancer treatments run too long.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2317303d'/><rect x='11' width='10' height='32' fill='white'/><circle cx='16' cy='16' r='7' fill='%23f26a1b'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="name">Snow Day</p>
+  <nav><a href="#tested">Is it better?</a><a href="#limits">What it can’t do</a><a href="https://github.com/TheerawitDev/snow-day">Code</a></nav>
+</header>
+<main>
+  <section class="top">
+    <h1>A storm closed the cancer clinic. Who gets the <span class="nb">catch-up</span> appointments?</h1>
+    <p>Radiotherapy works best without gaps. Snow Day helps the clinic’s team share out the few extra appointments, so that fewer treatments run too long.</p>
+  </section>
+
+  <section class="tool" aria-label="Planner">
+    <form class="settings" id="settings">
+      <fieldset><legend>Days the clinic was closed</legend><div class="days" id="closed"></div></fieldset>
+      <label class="num">Extra places each Saturday<input type="number" id="sat" min="0" max="60" inputmode="numeric"></label>
+      <label class="num">Second visits each weekday<input type="number" id="eve" min="0" max="40" inputmode="numeric"></label>
+      <button type="button" class="quiet" id="own">Use your own list</button>
+    </form>
+
+    <div class="answer">
+      <div class="switch" role="group" aria-label="How to share out the places">
+        <button type="button" data-rule="none">Do nothing</button>
+        <button type="button" data-rule="calls">First to call</button>
+        <button type="button" data-rule="snowday">Snow Day</button>
+      </div>
+      <p class="result" id="result" aria-live="polite"></p>
+    </div>
+    <p class="error" id="error" role="alert" hidden></p>
+
+    <div class="key" aria-hidden="true">
+      <span><i class="k t"></i>Treatment</span><span><i class="k m"></i>Missed</span><span><i class="k c"></i>Catch-up</span><span><i class="k p"></i>Planned last day</span><span><i class="k o"></i>After the planned last day</span>
+    </div>
+    <div class="scroll"><div class="board" id="board"></div></div>
+    <p class="note" id="note"></p>
+  </section>
+
+  <section class="calls" id="calls">
+    <div><h2>Call list</h2><p>Patients to offer a place, by day. The care team checks each one before anyone calls.</p><button type="button" id="copy">Copy the call list</button></div>
+    <div id="list"></div>
+  </section>
+
+  <section id="why" class="prose">
+    <h2>Why not go by who calls first?</h2>
+    <p>In a study of 15,010 planned visits at one US centre, patients came to 94% of them on normal days and 78% on days with severe winter weather <a href="#s1">[1]</a>. The missed treatments are added at the end, so the course takes longer.</p>
+    <p>For some fast-growing cancers a longer course lowers the chance of controlling the tumour. The Royal College of Radiologists in the UK asks clinics to keep the extension to two days or less for at least 95% of these patients. Slower-growing cancers have the same target, with weaker evidence <a href="#s2">[2]</a>.</p>
+    <p>Weekends make this hard to judge by eye. Two people miss the same Thursday and Friday. One finishes two days late, the other four, because their last treatments fall over a weekend. Snow Day works out every last day, then shares the places.</p>
+  </section>
+
+  <section id="tested">
+    <div class="prose"><h2>Is it better?</h2><p id="testedText"></p></div>
+    <div id="chart"></div>
+    <div class="prose"><p id="testedNote"></p></div>
+  </section>
+
+  <section id="limits" class="prose">
+    <h2>What it can’t do</h2>
+    <ul>
+      <li>It has not been used in a clinic, and no clinician has reviewed it yet.</li>
+      <li>It plans dates only. It does not calculate dose. If a course still runs over the limit, a clinician and a physicist need to look at it.</li>
+      <li>It leaves out second visits when each treatment is above 2.2 Gy, and never gives one patient second visits on two days in a row. Second visits must be at least six hours apart, which the clinic has to arrange.</li>
+      <li>It does not fit high-dose courses given in a few treatments (SABR), internal radiotherapy, or treatments given less than daily.</li>
+      <li>The guideline is from the UK, 2019. A clinic should use its own protocol where the two differ.</li>
+    </ul>
+    <p>Nothing you type leaves this page.</p>
+  </section>
+
+  <section id="sources" class="prose">
+    <h2>Sources</h2>
+    <ol>
+      <li id="s1"><span id="src1"></span></li>
+      <li id="s2">The Royal College of Radiologists. <a href="https://www.rcr.ac.uk/media/z5jgmrhd/rcr-publications_the-timely-delivery-of-radical-radiotherapy-guidelines-for-the-management-of-unscheduled-treatment-interruptions-4th-edition_january-2019.pdf">The timely delivery of radical radiotherapy: guidelines for the management of unscheduled treatment interruptions, 4th edition</a>. London, 2019. Patient groups: pages 12 and 13. Catch-up methods: pages 17 and 24 to 27.</li>
+    </ol>
+    <p>The exact plans come from <a href="https://highs.dev">HiGHS</a>, an open-source solver, running in your browser. Built by Theerawit Waithayawan with help from Claude Code (Anthropic).</p>
+  </section>
+</main>
+
+<dialog id="detail" aria-labelledby="dName"><button class="close" type="button" aria-label="Close">Close</button><div id="dBody"></div></dialog>
+<dialog id="paste" aria-labelledby="pName"><button class="close" type="button" aria-label="Close">Close</button>
+  <h2 id="pName">Use your own list</h2>
+  <p>One patient per line: code, tumour, treatments left from the first closed day, Gy per treatment, can come on a weekend, can come twice in a day. Use codes, not names.</p>
+  <textarea id="text" rows="10" spellcheck="false" aria-label="Patient list"></textarea>
+  <p class="error" id="pasteError" role="alert" hidden></p>
+  <p><button type="button" id="usePaste">Plan this list</button> <button type="button" class="quiet" id="example">Back to the example</button></p>
+</dialog>
+<script src="vendor/highs.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
