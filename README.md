@@ -74,7 +74,7 @@ No packages to install. To run the page, serve the `web` folder, for example `py
 
 ## AI use
 
-Built by Theerawit Waithayawan with help from Claude Code (Anthropic), which did much of the research, code, tests and writing. The narrator in the video is a computer voice (Kokoro).
+Built by Theerawit Waithayawan with help from Claude Code (Anthropic), which did much of the research, code, tests and writing. The face and voice in the video are Theerawit's own; the background was removed and the sound was cleaned with software.
 
 ## Licences
 
